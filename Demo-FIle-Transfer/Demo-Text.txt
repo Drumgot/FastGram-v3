@@ -1,0 +1,18 @@
+Fastgram: Phá vỡ mọi giới hạn tốc độ nhắn tin!
+Bạn đang tìm kiếm một ứng dụng chat thực sự tối ưu, không giật lag và không ngốn tài nguyên máy tính? Giữa vô vàn các phần mềm nhắn tin cồng kềnh hiện nay, Fastgram xuất hiện như một luồng gió mới, mang đến trải nghiệm giao tiếp tinh gọn và siêu tốc độ.
+
+Được phát triển dựa trên sức mạnh của giao thức mạng UDP, Fastgram chủ động loại bỏ hoàn toàn các bước thiết lập kết nối rườm rà. Ngay khi bạn nhấn Enter, dữ liệu đã lập tức được đẩy thẳng đến màn hình của người nhận. Không cần chờ đợi phản hồi vòng vèo, không có độ trễ!
+
+Những điểm sáng khiến bạn không thể bỏ qua Fastgram:
+
+Tốc độ truyền tải chớp nhoáng: Nhờ đặc thù "gửi và quên" của UDP, luồng dữ liệu được truyền đi liên tục. Fastgram mang đến cảm giác chat real-time chân thực nhất, lý tưởng cho những tình huống cần trao đổi thông tin khẩn cấp.
+
+Trò chuyện nhóm (Multi-client) mượt mà: Máy chủ được thiết kế tối ưu để xử lý nhiều kết nối cùng lúc. Dù trong phòng chat có đông thành viên đến đâu, các cuộc thảo luận đội nhóm vẫn diễn ra trơn tru, không lo nghẽn mạng hay rớt tin nhắn.
+
+Giao diện trực quan, dễ làm quen: Thiết kế cửa sổ ứng dụng đề cao tính thực dụng. Không có những nút bấm phức tạp hay tính năng thừa thãi, mọi thứ được bố trí gọn gàng để bạn tập trung 100% vào nội dung câu chuyện.
+
+Siêu nhẹ & Tiết kiệm tài nguyên: Khác với các ứng dụng ngốn RAM hiện nay, Fastgram chạy cực kỳ êm ái dưới nền. Bạn có thể vừa mở phần mềm lập trình, vừa chơi game nặng mà Fastgram vẫn hoạt động mượt mà, không hề gây giật lag máy.
+
+Tối ưu hoàn hảo cho mạng nội bộ: Fastgram phát huy sức mạnh tối đa trong môi trường mạng LAN, đảm bảo kết nối nội bộ giữa các máy tính luôn thông suốt mà không cần phụ thuộc vào tình trạng cáp quang Internet.
+
+Với Fastgram, giao tiếp là phải nhanh chóng, đơn giản và hiệu quả. Hãy cài đặt và trải nghiệm ngay hôm nay để cảm nhận sự khác biệt của một phần mềm chat được tối ưu hóa đến từng dòng code!
